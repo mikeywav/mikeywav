@@ -9,6 +9,6 @@ A lightweight SignalRGB alternative that uses way less RAM.
 
 <br/>
 
-<img src="lastbreath.gif" width="260"/>
+<img src="lastbreath.gif" width="100%"/>
 
 </div>
